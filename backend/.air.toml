@@ -1,0 +1,31 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+  # Perintah untuk membuild project.
+  cmd = "go build -o ./tmp/main.exe ./cmd/api"
+  
+  # Binary executable hasil kompilasi
+  bin = "./tmp/main.exe"
+  
+  # Tunda sesaat sebelum rebuild untuk mencegah kompilasi beruntun
+  delay = 1000
+  
+  # Abaikan directory ini untuk live-reload
+  exclude_dir = ["tmp", "vendor", "testdata", "frontend", "docs"]
+  
+  # Termasuk file spesifik ini
+  include_ext = ["go", "tpl", "tmpl", "html", "env"]
+  
+  # Gagal build tetap lanjut (jangan crash)
+  stop_on_error = true
+
+[color]
+  build = "yellow"
+  main = "magenta"
+  runner = "green"
+  watcher = "cyan"
+
+[misc]
+  # Bersihkan folder temporary ketika server mati
+  clean_on_exit = true
