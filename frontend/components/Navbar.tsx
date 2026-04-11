@@ -51,7 +51,7 @@ export default function Navbar() {
         onSuccess={(userData) => setUser(userData)} 
       />
 
-      <nav className={`fixed w-full z-50 transition-all duration-500 pt-4 pb-4 px-6 md:px-12 flex justify-between items-center text-pearl ${isScrolled || mobileMenuOpen ? 'bg-obsidian/95 backdrop-blur-xl border-b border-zinc-800/80' : 'bg-transparent'}`}>
+      <nav className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 pt-4 pb-4 px-6 md:px-12 flex justify-between items-center text-pearl ${isScrolled || mobileMenuOpen ? 'bg-obsidian/95 backdrop-blur-xl border-b border-zinc-800/80' : 'bg-transparent'}`}>
         
         {/* Brand Logo */}
         <div className="z-50 cursor-pointer flex items-center">
@@ -67,6 +67,7 @@ export default function Navbar() {
           <a href="#philosophy" className="hover:text-champagne transition-colors duration-300">{dict.philosophy}</a>
           <a href="#rooms" className="hover:text-champagne transition-colors duration-300">{dict.rooms}</a>
           <a href="#amenities" className="hover:text-champagne transition-colors duration-300">{dict.amenities}</a>
+          <a href="#location" className="hover:text-champagne transition-colors duration-300">{dict.location}</a>
         </div>
 
         {/* Desktop Actions */}
@@ -116,11 +117,12 @@ export default function Navbar() {
       </nav>
 
       {/* Mobile Full Screen Menu */}
-      <div className={`fixed inset-0 bg-obsidian z-40 transition-transform duration-700 ease-in-out flex flex-col justify-center items-center ${mobileMenuOpen ? 'translate-y-0' : '-translate-y-full'}`}>
+      <div className={`fixed inset-0 overflow-y-auto bg-obsidian z-40 transition-transform duration-700 ease-in-out flex flex-col justify-center items-center ${mobileMenuOpen ? 'translate-y-0' : '-translate-y-full'}`}>
         <div className="flex flex-col items-center gap-10 text-xl font-serif text-zinc-400 uppercase tracking-widest mt-12 w-full px-6">
           <a href="#philosophy" onClick={() => setMobileMenuOpen(false)} className="hover:text-champagne text-pearl">{dict.philosophy}</a>
           <a href="#rooms" onClick={() => setMobileMenuOpen(false)} className="hover:text-champagne text-pearl">{dict.rooms}</a>
           <a href="#amenities" onClick={() => setMobileMenuOpen(false)} className="hover:text-champagne text-pearl">{dict.amenities}</a>
+          <a href="#location" onClick={() => setMobileMenuOpen(false)} className="hover:text-champagne text-pearl">{dict.location}</a>
           
           <div className="w-12 h-px bg-zinc-800 my-4"></div>
           

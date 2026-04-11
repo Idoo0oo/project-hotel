@@ -4,6 +4,7 @@ export const dictionaries = {
       philosophy: "Philosophy",
       rooms: "The Suites",
       amenities: "Amenities",
+      location: "Location",
       reserve: "RESERVE"
     },
     hero: {
@@ -13,17 +14,45 @@ export const dictionaries = {
     },
     philosophy: {
       tag: "Our Philosophy",
-      title: "\"A SANCTUARY OF SHARP ELEGANCE AMIDST THE CHAOS OF TOMORROW.\"",
-      desc: "Founded in 2026, JHL Solitaire Gading Serpong breaks the mold of traditional hospitality. We stripped away the unnecessary, the rounded, and the predictable. What remains is a raw, unapologetic dedication to perfection serving the world's most discerning individuals. Every sharp edge, every beam of light, and every thread of linen is curated to defy average and redefine opulence."
+      title: "\"THE PINNACLE OF DIAMOND ELEGANCE. A MONUMENT TO ABSOLUTE SUCCESS.\"",
+      desc: "Crowning the Gading Serpong skyline since 2018, JHL Solitaire shatters the mundane. Anchored in the 'Panca Krida' vision of founder Jerry Hermawan Lo, this MURI-awarded diamond architectural masterpiece was forged not just to host, but to epitomize the finest experience of living to the fullest. Here, luxury isn't a standard; it's a relentless pursuit of perfection."
     },
     amenities: {
       title1: "Curated",
       title2: "Privileges",
-      subtitle: "Exclusive access to world-class facilities designed for the ultimate evasion from the mundane.",
+      subtitle: "Exclusive access to JHL Solitaire's world-class realms, forged for profound evasion.",
       items: [
-        { title: "Michelin Gastronomy", desc: "Three exclusive in-house restaurants led by global award-winning executive chefs." },
-        { title: "Holistic Obsidian Spa", desc: "A subterranean wellness sanctuary featuring volcanic rock therapies and plunge pools." },
-        { title: "24/7 Elite Butler", desc: "Personalized assistance that anticipates your every need before you even speak it." },
+        { title: "Epicurean Symphony", desc: "Savor the uncompromising local and international culinary mastery at Mangan All Day Dining and the regal Royal Eight Chinese Dining." },
+        { title: "Acqua Spa Sanctuary", desc: "A transcendent oasis of healing featuring our signature Bamboo Breeze massage and an esoteric Himalayan Salt Room." },
+        { title: "Acquaree Kids Journey", desc: "Southeast Asia's pioneering kids' spa. An exclusive sanctuary specifically crafted to indulge the youngest of elites." },
+        { title: "Nocturnal Escapades", desc: "Immerse yourself in high-society evenings at Al Gusto Italian Dining or sip healing-inspired alchemy at the Empress China Bar." },
+        { title: "The Sky Ballroom", desc: "An architectural marvel suspended above the city, offering 180-degree panoramic skyline views for monumental events." },
+        { title: "Elite Bespoke Service", desc: "Our legendary concierge and butler regimens anticipate every nuance of your rhythm, turning unspoken desires into immediate reality." }
+      ]
+    },
+    highlights: {
+      items: [
+        {
+          id: "architecture",
+          subtitle: "The Crown Jewel",
+          title: "MURI-Awarded Diamond Architecture",
+          desc: "A breathtaking feat of engineering and design. The first hotel to feature a spectacular jewel-shaped roof, setting a majestic silhouette against the Serpong skyline.",
+          image: "/facade.png"
+        },
+        {
+          id: "spa",
+          subtitle: "Pioneering Wellness",
+          title: "Acquaree Kids & Acqua Spa",
+          desc: "Experience Southeast Asia's first exclusive kids' spa, paired with adult volumetric wellness therapies including our signature volcanic rituals and Himalayan salt rooms.",
+          image: "/suite.png"
+        },
+        {
+          id: "dining",
+          subtitle: "Epicurean Masterpieces",
+          title: "Unrivaled Gastronomy",
+          desc: "Five extraordinary culinary destinations. From the global feasts at Mangan All Day Dining to the regal oriental flavors of Royal Eight Chinese Dining, every bite is an event.",
+          image: "/deluxe.png"
+        }
       ]
     },
     location: {
@@ -68,6 +97,7 @@ export const dictionaries = {
       philosophy: "Filosofi",
       rooms: "Daftar Kamar",
       amenities: "Fasilitas",
+      location: "Lokasi",
       reserve: "PESAN"
     },
     hero: {
@@ -77,17 +107,45 @@ export const dictionaries = {
     },
     philosophy: {
       tag: "Filosofi Kami",
-      title: "\"TEMPAT SUCI DENGAN KEANGGUNAN TAJAM DI TENGAH KEKACAUAN ESOK HARI.\"",
-      desc: "Didirikan pada tahun 2026, JHL Solitaire Gading Serpong mendobrak batasan keramahan tradisional. Kami menyingkirkan elemen yang tidak perlu, membulat, dan dapat ditebak. Yang tersisa hanyalah dedikasi murni tak tertandingi pada kesempurnaan. Setiap sudut tajam, setiap pendaran cahaya, dirancang untuk melawan hal-hal standar dan mendefinisikan ulang makna kemewahan."
+      title: "\"KEMEGAHAN MAHKOTA BERLIAN. MONUMEN MENUJU KESEMPURNAAN ABSOLUT.\"",
+      desc: "Menjulang di awan Gading Serpong sejak 2018, JHL Solitaire mendobrak konvensi kemewahan. Terlahir dari perwujudan visi 'Panca Krida' sang pendiri, Jerry Hermawan Lo, mahakarya berarsitektur berlian peraih rekor MURI ini dibangun untuk satu tujuan sakral: memberikan esensi tertinggi dalam menikmati hidup. Di sini, kemewahan bukanlah sekadar standar, melainkan sebuah ikrar tanpa kompromi."
     },
     amenities: {
       title1: "Hak",
       title2: "Istimewa",
-      subtitle: "Akses eksklusif menuju fasilitas kelas dunia yang diciptakan khusus untuk merelaksasikan diri dari rutinitas.",
+      subtitle: "Kunci pelarian eksklusif menuju berbagai alam fasilitas kelas dunia rancangan JHL Solitaire.",
       items: [
-        { title: "Sajian Bintang Michelin", desc: "Tiga restoran internal eksklusif yang secara spesifik dipimpin oleh Executive Chef peraih penghargaan global." },
-        { title: "Spa Holistik Obsidian", desc: "Pusat kebugaran eksoteris bawah tanah dengan terapi pijat batu vulkanik dan kolam rendam alam." },
-        { title: "Butler Pribadi 24 Jam", desc: "Asisten pribadi kelas VIP yang sigap mengantisipasi segala kebutuhan Anda sebelum Anda memintanya." },
+        { title: "Simfoni Epikurean", desc: "Nikmati mahakarya kuliner tiada tara melalui sajian internasional di Mangan All Day Dining dan jamuan megah khas Royal Eight Chinese Dining." },
+        { title: "Suaka Acqua Spa", desc: "Oasis penyembuhan diri eksoteris yang dilengkapi perawatan paripurna Bamboo Breeze Massage dan kedamaian mutlak di Ruang Garam." },
+        { title: "Acquaree Kids Journey", desc: "Fasilitas spa mewah khusus anak pertama di Asia Tenggara. Suaka bermain dan relaksasi untuk memanjakan para pewaris muda Anda." },
+        { title: "Eskapisme Nokturnal", desc: "Kuasai kemewahan malam bersama tata swara berkelas klasik Al Gusto Italian Dining atau cicipi alkimia koktail di Empress China Bar." },
+        { title: "The Sky Ballroom", desc: "Mahakarya mahkota gantung yang menawarkan pesona panorama angkasa raya 180 derajat. Panggung absolut bagi perayaan seremonial Anda." },
+        { title: "Layanan Bespoke Elit", desc: "Dedikasi pelayanan personal tingkat mutlak dari barisan butler kami yang memahami ritme Anda, memenuhi hasrat sebelum satu patah kata pun terucap." }
+      ]
+    },
+    highlights: {
+      items: [
+        {
+          id: "architecture",
+          subtitle: "Mahkota Gading Serpong",
+          title: "Arsitektur Berlian Peraih MURI",
+          desc: "Sebuah mahakarya desain rekayasa absolut. Merupakan hotel pertama yang menorehkan rekor atap berbentuk permata monumental yang menghiasi angkasa.",
+          image: "/facade.png"
+        },
+        {
+          id: "spa",
+          subtitle: "Inovasi Suaka Relaksasi",
+          title: "Acquaree Kids & Acqua Spa",
+          desc: "Rasakan kemewahan spa anak pertama dan satu-satunya di Asia Tenggara. Berdampingan dengan fasilitas relaksasi dewasa yang memadukan terapi vulkanik dan kedamaian ruang garam murni.",
+          image: "/suite.png"
+        },
+        {
+          id: "dining",
+          subtitle: "Simfoni Mahakarya Rasa",
+          title: "Gastronomi Tak Tertandingi",
+          desc: "Lima destinasi epikurean yang berdiri di kelasnya tersendiri. Dari perpaduan rasa global di Mangan hingga jamuan oriental berkelas di Royal Eight Chinese.",
+          image: "/deluxe.png"
+        }
       ]
     },
     location: {

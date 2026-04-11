@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { dictionaries } from "../locales/dictionaries";
+import StackedSlider from "../components/StackedSlider";
 
 type Hotel = {
   id: string;
@@ -142,6 +143,14 @@ export default async function Home({ searchParams }: Props) {
         </div>
       </section>
 
+      {/* 3.5 AUTHENTIC HIGHLIGHTS SLIDER */}
+      <section className="py-12 md:py-24 bg-obsidian border-b border-zinc-900 overflow-hidden relative z-20">
+        <div className="absolute inset-0 bg-gradient-to-b from-obsidian-light/50 to-obsidian pointer-events-none"></div>
+        <div className="relative z-10 px-6 md:px-12">
+          <StackedSlider slides={dict.highlights.items} />
+        </div>
+      </section>
+
       {/* 4. Z-PATTERN ALTERNATING ROOM CARDS & MOBILE FIX */}
       <section id="rooms" className="py-32 px-6 md:px-12 bg-obsidian relative z-20 overflow-hidden">
         <div className="max-w-[1400px] mx-auto">
@@ -206,7 +215,7 @@ export default async function Home({ searchParams }: Props) {
       </section>
       
       {/* -------------------- LOCATION -------------------- */}
-      <section className="bg-obsidian py-24 md:py-32 px-6 md:px-12 relative z-10 border-t border-zinc-900">
+      <section id="location" className="bg-obsidian py-24 md:py-32 px-6 md:px-12 relative z-10 border-t border-zinc-900">
         <div className="max-w-7xl mx-auto flex flex-col xl:flex-row gap-16 md:gap-24 items-center">
           
           {/* Details */}
@@ -233,7 +242,7 @@ export default async function Home({ searchParams }: Props) {
                </div>
              </div>
              
-             <a href="https://maps.app.goo.gl/L5GrtYk3hHkRREbQ7" target="_blank" rel="noreferrer" className="mt-12 w-fit border border-zinc-800 px-8 py-4 text-xs font-sans tracking-[0.2em] uppercase text-pearl hover:bg-pearl hover:text-obsidian transition-colors">
+             <a href="https://maps.app.goo.gl/6sE6HidszDb7YDRd9" target="_blank" rel="noreferrer" className="mt-12 w-fit border border-zinc-800 px-8 py-4 text-xs font-sans tracking-[0.2em] uppercase text-pearl hover:bg-pearl hover:text-obsidian transition-colors">
                Get Directions
              </a>
           </div>
@@ -242,7 +251,7 @@ export default async function Home({ searchParams }: Props) {
           <div className="w-full xl:w-7/12 aspect-square md:aspect-[16/9] bg-[#050505] relative border border-zinc-900 group overflow-hidden">
             <div className="absolute inset-0 bg-obsidian/20 group-hover:bg-transparent transition-colors z-10 pointer-events-none"></div>
             <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1983.151978393529!2d106.62635390772271!3d-6.241513233810243!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69fc7055e82bd5%3A0xc3fecbc7d32a106f!2sJHL%20Solitaire%20Gading%20Serpong!5e0!3m2!1sen!2sid!4v1714000100000!5m2!1sen!2sid" 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.062918301155!2d106.62053669999999!3d-6.2554416999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69fc7a72f513bf%3A0x3c4348d03219e0dd!2sJHL%20Solitaire%20Gading%20Serpong!5e0!3m2!1sid!2sid!4v1775921146086!5m2!1sid!2sid" 
               width="100%" 
               height="100%" 
               style={{ border: 0, filter: "grayscale(100%) invert(100%) contrast(85%) opacity(80%)", mixBlendMode: "screen" }} 
